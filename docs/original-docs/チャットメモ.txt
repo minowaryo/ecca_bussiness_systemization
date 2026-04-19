@@ -1,0 +1,75 @@
+14:19 Ecca🌸 https://docs.google.com/spreadsheets/d/1C6wtYzUiID-lQyrz7lisKz0_KQgN71K5Y4kluLz1O08/edit?usp=drivesdk
+
+This file 1. My asisstant move from line Apps all the name of customers, adress, phone number, and what they’re order to this google sheets so it will be easier to me to track, and easier to print
+
+https://docs.google.com/spreadsheets/d/1l2O4PJnjUSKpkts9Cd5Bya7SSV23qHAbnbHzSHpGHNk/edit?usp=drivesdk
+
+This second file it for : Shoes order list on this month
+Like we devided per category
+Like Shoes, Drugstore, Branded Item, Food and Souvenirs
+14:20 Ecca🌸 It just a simple file we can do
+14:22 Ecca🌸 I know, its not the best way but with how busy and demanding our customers is, for now kinda hard to find the simplest and effective way to make it easier.
+14:23 Ecca🌸 I will give you another file that we work on because all these sheets I gave kinda messy lol
+17:58 Ecca🌸 https://docs.google.com/spreadsheets/d/1it8PtT4kKv3EvLlb_sgEaioILcwlEO00XDjM_kNN1iI/edit?usp=drivesdk
+17:58 みのわ りょう Thanks for the file. I haven’t checked the contents yet, so I’ll take a closer look later. do you enter all the data into Excel and reference it yourself?
+17:58 みのわ りょう Yeah, let me know if there are any other files!
+18:03 Ecca🌸 My team doing almost all of these
+I more into customer relation and sorting marketing content.
+
+We are on Line Group 
+So whenever there’s a new order
+They will move it to Excel
+I will checking every night after close book everyday
+
+Check the accuracy between Line Group and the Excel Files they send me, calculating balance, check money income and make it match with the bank account.
+18:03 Ecca🌸 画像
+18:03 Ecca🌸 Simple group like this, and they will make it neat on excel
+19:07 みのわ りょう So far, the tasks that are occurring are mainly related to checking whether the bank account balance and product prices are correct, right?
+19:08 みのわ りょう Could you also tell me about any other tasks you, and your team're currently doing, even if it's just in bullet points? And if there are any problems you're having with your work, or any parts you'd like to automate, could you tell me about them, perhaps as a trial run?
+19:10 みのわ りょう Actually, thinking about this part of the question is really difficult, so just answer as if you have an answer 🤔 It's quite rare to have a specific point you want to systematize.
+19:12 Ecca🌸 画像
+19:12 Ecca🌸 This one
+19:12 Ecca🌸 Look how many DM’s I get whenever I upload some products
+19:13 Ecca🌸 I really wish there are any Apps or third party system AI generated who can helps me replying them
+19:14 Ecca🌸 I already divided the order and the chat through WhatsApp (2 numbers) and DM instagram but the ammout of the chat is always insane
+19:19 みのわ りょう I see, so that's an incredible number of orders and inquiries. But does that mean the operations can't keep up? By the way, does Ecca handle all the customer replies? By herself?
+19:22 Ecca🌸 Yeah, I keep my part on Instagram because I still want to have relationship and closer with my customers
+
+But 2 of my team will charge for WhatsApp
+We use 2 line numbers for WA
+So no one will overwhelmed taking care replying the chat
+19:23 みのわ りょう So, from what we've been discussing, it sounds like it would be nice to have something like an AI chatbot. For example, it doesn't seem that difficult to extract all messages from WhatsApp and Instagram and display them on one page. Also, it doesn't seem that difficult to create a set of standardized replies, like specfic numbers like five different response patterns, and then create some exceptions where only you can respond, and then send sample replies.
+19:25 みのわ りょう Even just having a draft of the response prepared to some extent could significantly improve work efficiency? Wouldn't systematizing a process where ecca reviews the AI-generated response also increase efficiency?🤔
+19:45 みのわ りょう Are the WhatsApp and Instagram accounts you use business accounts?
+20:21 Ecca🌸 Actually, for my workflow, I’d prefer the AI to handle the first replies directly without review. That way, conversations can move faster and get to the point quickly for common inquiries. So when I get back to reply they already happened at least some initial message.
+
+For more complex or sensitive cases, my team or I can take over.
+20:23 Ecca🌸 Yeah on WhatsApp but not on Instagram
+
+Because Instagram business require me to open my account publicy
+I used to use that business tools, But I’d prefer private my accout because a lot of scam account in Indonesia often using my content, or tracking my followers.
+20:27 Ecca🌸 https://docs.google.com/spreadsheets/d/1FZgbjaVr8llnHEYxcuho5aFjGHMgDzhmAi5PNna5qDU/edit?usp=sharing
+
+Another files
+The same format with file no 1 
+This adress list and customer details
+2026.04.19 日曜日
+10:26 みのわ りょう I think your current business process is as follows. I tried illustrating it, but is it correct?
+10:26 みのわ りょう 画像
+10:28 みのわ りょう For now, you've mentioned wanting to implement automated replies for customer inquiries, and it seems like this is likely possible with WhatsApp, but it looks like it will be a bit difficult with Instagram because it's a private account.
+10:31 みのわ りょう Looking at the business processes, are there any other issues or time-consuming parts you're experiencing?
+Things like checking inventory and verifying customer information, so there seems to be other room for improvement in those areas though ()
+11:29 Ecca🌸 Totally! 100% accurate. Supplier contact for Japan is manage by me
+
+Supplier contact for another countries (Turkey, Thai, SG) by my assistant
+
+Logistic is 100% managed by my team 
+(Different with assistant or WA team)
+I’m just checking and make sure the shipping procedure right on time as estimated time.
+
+11:30 Ecca🌸 Right, verifying customer information kinda takes time
+
+We chat with that customers, we copy the adress and order information and we’ve shared on Line Apps group.
+After that my team move it to Excel and gave me to check the accuracy
+11:31 Ecca🌸 Do you think there’s some hole that make our work slower than how it shoulf be?
+11:32 Ecca🌸 Happy sunday btw Ryo!! Please take enough rest(istirahat)(istirahat)

@@ -1,0 +1,198 @@
+================================================================================
+ECCA BUSINESS AUTOMATION PROJECT — HANDOFF SUMMARY
+Prepared by: Ryo
+================================================================================
+
+--------------------------------------------------------------------------------
+1. BACKGROUND & CONTEXT
+--------------------------------------------------------------------------------
+
+Ecca runs a small personal business in Indonesia, selling products such as shoes
+and cosmetics. She sources products from suppliers and sells them directly to
+customers. Acquisition is driven through Instagram, and orders/inquiries are
+handled via Instagram DM and WhatsApp.
+
+She has a small team:
+- Ecca handles Instagram DM personally (relationship-focused)
+- 2 team members handle WhatsApp across 2 separate lines
+
+The volume of incoming messages is extremely high whenever she posts new products,
+causing significant operational strain.
+
+--------------------------------------------------------------------------------
+2. CURRENT ECOSYSTEM (AS-IS)
+--------------------------------------------------------------------------------
+
+① ACQUISITION
+  - Instagram (Private account, managed by Ecca)
+  - Product showcase only — no API access due to private account setting
+
+② INQUIRY HANDLING (3 separate channels, no unified inbox)
+  - Instagram DM      → Ecca handles personally (manual)
+  - WhatsApp Line #1  → Team handles (manual)
+  - WhatsApp Line #2  → Team handles (manual)
+
+③ ORDER MANAGEMENT
+  - Shopify (already in use)
+  - Orders from WA are likely manually transcribed into Shopify
+
+④ BACKEND OPERATIONS (all manual, outside Shopify)
+  - LINE Group        → Internal team communication only (no customer contact)
+  - Suppliers         → Manual procurement (individual contact per order)
+  - Logistics         → Manual shipping arrangement (JNE / SiCepat etc.)
+  - Bank Account      → Manual payment collection and verification
+
+Key gaps identified:
+  - Customer data scattered across 3 channels with no unified view
+  - No automation between WhatsApp and Shopify
+  - Manual transcription cost between WA orders and Shopify entry
+  - Procurement, shipping, payment not synchronized with Shopify
+
+--------------------------------------------------------------------------------
+3. CONSTRAINTS IDENTIFIED
+--------------------------------------------------------------------------------
+
+INSTAGRAM:
+  - Ecca uses a PRIVATE account (intentional — to protect against scam accounts
+    and follower tracking, which is common in Indonesia)
+  - Instagram Graph API requires a Business (public) account → NOT available
+  - Therefore: Instagram DM automation is NOT possible without making account public
+  - Decision: Keep Instagram private. Ecca continues to handle DMs manually.
+  - Mitigation: Instagram Quick Replies (native feature) can reduce manual effort
+
+WHATSAPP:
+  - Currently using WhatsApp Business App (free) — no API access
+  - WhatsApp Cloud API (paid, Meta-reviewed) required for full automation
+  - Moving to Cloud API requires Meta developer app setup and review process
+  - Personal numbers cannot be directly migrated to Cloud API
+
+--------------------------------------------------------------------------------
+4. AUTOMATION DIRECTION
+--------------------------------------------------------------------------------
+
+Since Instagram API is unavailable, automation focus shifts entirely to WhatsApp.
+
+Ecca's stated preference:
+  - AI handles FIRST REPLIES automatically (no review required)
+  - For complex or sensitive cases: team or Ecca takes over manually
+  - Speed is the priority — customers should get an initial response quickly
+
+Proposed flow:
+  Incoming WA message
+        ↓
+  AI auto-reply (no human review for common inquiries)
+        ↓
+  ┌─────────────────────────────────┐
+  Common inquiry               Complex / sensitive
+  (price, stock, shipping)     (complaint, VIP, negotiation)
+        ↓                           ↓
+  Conversation resolved       Notify team / Ecca → manual takeover
+
+Escalation trigger examples:
+  - Keyword detection ("komplain", "rusak", "tipu")
+  - Customer repeats same question 2+ times
+  - AI cannot confidently answer
+  - High-value order above a threshold amount
+
+--------------------------------------------------------------------------------
+5. ALTERNATIVE APPROACHES EVALUATED
+--------------------------------------------------------------------------------
+
+A. Order Form via Bio Link (Linktree / Google Forms)
+   → Redirect customers from Instagram bio to structured order form
+   → Reduces DM volume at the source
+   → Free, zero tech risk, can be done immediately
+   → Risk: customers may prefer DM and drop off at form
+
+B. Instagram Quick Replies (native feature)
+   → Pre-set common replies triggered by slash commands (e.g. /ship, /stock)
+   → Free, no API required, available now
+   → Limitation: not AI-driven, does not learn, limited to preset patterns
+
+C. Manychat (no-code bot, Meta-approved)
+   → Meta-certified Instagram/WA automation tool
+   → Handles API approval internally — accessible for small businesses
+   → Keyword-triggered auto-replies + escalation to human
+   → Cost: free tier available, ~$15/month at scale
+   → Limitation: customization ceiling, less flexible than custom build
+
+D. Custom AI Agent (Claude API + WhatsApp Cloud API)
+   → AI references live inventory (Google Sheets), shipping APIs (JNE/SiCepat)
+   → Fully customizable tone trained on Ecca's past replies
+   → Web scraping for supplier stock/price monitoring (daily)
+   → Most powerful but requires: Meta review, dev setup, ongoing maintenance
+   → Prerequisite: inventory data must be structured first
+
+RECOMMENDED ORDER:
+  1. Instagram Quick Replies — set up this week (free, immediate)
+  2. Bio Link order form — reduce DM volume structurally
+  3. Manychat — if volume still unmanageable
+  4. Custom AI Agent + Cloud API — when business scales further
+
+--------------------------------------------------------------------------------
+6. BRAND & SECURITY CONSIDERATIONS
+--------------------------------------------------------------------------------
+
+- Ecca's private account is intentional and should NOT be changed
+- Scam accounts in Indonesia frequently copy content and track followers
+- Protective measures in place / recommended:
+    · Watermark all product images (Canva)
+    · Keep follower list private (Settings → Privacy)
+    · Post regular scam awareness stories
+    · Report copycat accounts via Meta copyright form
+- All automation should respect her brand tone — drafts must sound like Ecca,
+  not generic customer service
+
+--------------------------------------------------------------------------------
+7. KEY QUESTIONS FOR NEXT ECCA SESSION
+--------------------------------------------------------------------------------
+
+These must be confirmed before any technical work begins:
+
+  Q1. How are WhatsApp orders currently entered into Shopify?
+      (Manual transcription? Or does she share a Shopify link?)
+
+  Q2. Is bank payment confirmation linked to Shopify order status?
+      (Or is it tracked separately — e.g. in a spreadsheet or manually?)
+
+  Q3. What information is shared between WA team members via LINE Group?
+      (Order status? Customer details? Stock updates?)
+
+  Q4. What is the most repeated question Ecca / team receives?
+
+  Q5. What percentage of DM inquiries convert to actual orders?
+
+  Q6. Is Ecca open to a structured order form to reduce free-form DM ordering?
+
+  Q7. Which WhatsApp Business setup is currently in use?
+      (Personal app? Business App? Or already Cloud API?)
+
+--------------------------------------------------------------------------------
+8. OUTPUTS PRODUCED IN THIS SESSION
+--------------------------------------------------------------------------------
+
+  - ecca_discovery.docx
+    → Structured 8-section interview guide for Ecca discovery session
+    → Includes: channel overview, customer profile, pain point Q&A,
+      bottleneck scoring table, automation comfort boundaries, priority grid
+
+  - ecca_ecosystem.html
+    → Visual AS-IS ecosystem diagram (English)
+    → 4-layer flow: Acquisition → Inquiry → Order → Backend Operations
+    → Color-coded by owner (Ecca / Team / System / Manual / Payment)
+    → Includes gap analysis note at bottom
+
+--------------------------------------------------------------------------------
+9. OPEN ITEMS / DECISIONS PENDING
+--------------------------------------------------------------------------------
+
+  [ ] Confirm which WhatsApp setup Ecca currently uses (App vs Cloud API)
+  [ ] Confirm how Shopify is being used in practice today
+  [ ] Identify #1 bottleneck with Ecca (use discovery doc)
+  [ ] Decide: Manychat vs custom build for WhatsApp automation
+  [ ] Decide: implement order form before or after WA automation
+  [ ] Clarify supplier stock management — can it be structured for AI agent use?
+
+================================================================================
+END OF HANDOFF
+================================================================================
